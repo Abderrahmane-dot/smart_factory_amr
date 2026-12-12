@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>smart_factory_amr</name>
+  <version>1.0.0</version>
+  <description>Smart Factory AMR Navigation in ROS 2</description>
+  <maintainer email="abdoul@example.com">Abdoul</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>nav2_simple_commander</exec_depend>
+  <exec_depend>turtlebot3_navigation2</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
