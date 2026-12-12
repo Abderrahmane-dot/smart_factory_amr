@@ -64,3 +64,10 @@ Open three terminals and run each component in order:
 4. **Packaging Zone (Cyan)** — Unload goods for packaging
 5. **Shipping / Drop-Off (Blue)** — Final pallet drop-off
 6. **Charging Dock (Green)** — Return to base and recharge
+   ## Simulation Demo
+
+### Autonomous 6-Station Logistics Navigation (RViz2 & Gazebo)
+<img width="1278" height="745" alt="Autonomous 6-Station Logistics Navigation" src="https://github.com/user-attachments/assets/7155a3de-56ed-4002-af03-804fd0ba3cec" />
+
+### Real-Time Dynamic Obstacle Avoidance
+<img width="1275" height="744" alt="Real-Time Dynamic Obstacle Avoidance" src="https://github.com/user-attachments/assets/273437a0-93e3-46f6-b2bd-e00cd2c81185" />
