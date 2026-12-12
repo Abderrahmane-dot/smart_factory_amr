@@ -35,7 +35,7 @@ Prerequisites: **Ubuntu 24.04**, **ROS 2 Jazzy**, **Gazebo Sim**, `turtlebot3_ga
 ```bash
 mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src
-git clone [https://github.com/Abderrahmane-dot/smart_factory_amr.git](https://github.com/Abderrahmane-dot/smart_factory_amr.git)
+git clone https://github.com/Abderrahmane-dot/smart_factory_amr.git
 cd ~/ros2_ws
 colcon build --symlink-install
 source install/setup.bash
